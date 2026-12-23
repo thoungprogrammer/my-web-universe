@@ -4,16 +4,16 @@ body{
 
 h1{
     color: white;
+    text-align: center;
 }
 
 p{
     color: white;
+    text-align: center;
 }
 
 img{
     border: 5px solid white;
-}
-
-div{
-    text-align: center;
+    width: 50%;
+    margin-left: 25%;
 }
