@@ -14,3 +14,7 @@ p {
 .white-text{
   color: white;
 }
+
+.inner-box{
+  background-color: red;
+}
